@@ -105,14 +105,14 @@ Masks: Stored in PNG format, where each mask corresponds to a pixel-wise annotat
 ./dataset
 └─Combined-Crack
     ├─test
-    │   ├─images
-    │   └─masks
+    │   ├─Images
+    │   └─Masks
     ├─train
-    │   ├─images
-    │   └─masks
-    └─valid
-         ├─images
-         └─masks
+    │   ├─Images
+    │   └─Masks
+    └─val
+        ├─Images
+        └─Masks
 </pre>
 <br>
 <b>Combined-Crack Statistics</b><br>
