@@ -97,9 +97,9 @@ Masks: Stored in PNG format, where each mask corresponds to a pixel-wise annotat
 <h3>2.1 Download ImageMask Dataset</h3>
  If you would like to train this Combined-Crack Segmentation model,
  please download the dataset from
-<a href="https://www.kaggle.com/datasets/piyushsamant11/pidata-new-names/data">
-<b>Lung CT nodule/ Lesion Segmenbtation</b>
-</a>. and put it under the <b>./dataset</b> folder.
+<a href="https://www.kaggle.com/datasets/aryanbadiee/combinedcrack">
+<b>CombinedCrack</b>
+</a> <br>, and put it under the <b>./dataset</b> folder.
 <br>
 <pre>
 ./dataset
