@@ -99,7 +99,7 @@ Masks: Stored in PNG format, where each mask corresponds to a pixel-wise annotat
  please download the dataset from
 <a href="https://www.kaggle.com/datasets/aryanbadiee/combinedcrack">
 <b>CombinedCrack</b>
-</a> <br>, and put it under the <b>./dataset</b> folder.
+</a>, and put it under the <b>./dataset</b> folder.
 <br>
 <pre>
 ./dataset
